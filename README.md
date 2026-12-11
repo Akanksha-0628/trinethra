@@ -67,7 +67,7 @@ LLMs don't always return clean JSON. Solution: used regex to extract JSON from r
 ### Challenge 2: Prompt Engineering for Accurate Scoring
 The critical 6 vs 7 boundary required explicit instructions in the prompt — flagging supervisor biases (helpfulness bias, presence bias, halo effect) and distinguishing Layer 1 (task execution) from Layer 2 (systems building).
 
-### Challenge 4: Showing Uncertainty
+### Challenge 3: Showing Uncertainty
 Added "AI draft — review all evidence before finalizing" warning on the score card, and confidence level (low/medium/high) so interns treat output as a draft, not a verdict.
 
 ## What I'd Improve With More Time
