@@ -4,6 +4,12 @@
 ## What it does
 Trinethra takes a supervisor transcript as input, sends it to a local LLM (Ollama), and produces a structured analysis for psychology interns to review — including a rubric score (1-10), extracted evidence, KPI mapping, gap analysis, and follow-up questions.
 
+## Screenshots
+### Transcript Input & Score Overview
+![Trinethra Overview]<img width="1920" height="1020" alt="overview png" src="https://github.com/user-attachments/assets/9d62664f-5608-4728-9973-f9bee50159df" />
+### Structured Analysis & Evidence Breakdown
+![Trinethra Details]<img width="1920" height="1020" alt="Details png" src="https://github.com/user-attachments/assets/ebc8a346-0319-460e-9ef7-0c7a7aef756e" />
+
 ## Tech Stack
 - **Frontend:** React.js
 - **Backend:** Node.js + Express
